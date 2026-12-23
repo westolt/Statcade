@@ -4,7 +4,7 @@ const GameScreen = ({ game }) => {
         ? JSON.parse(loggedUserJSON)
         : null
 
-    const gameUrl = new URL(game.url)
+    const gameUrl = new URL(game.url, window.location.origin)
 
     gameUrl.searchParams.set('id', game.id)
 
