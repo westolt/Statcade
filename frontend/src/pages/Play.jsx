@@ -29,7 +29,7 @@ const Play = ({ games }) => {
         <div className='playbox'>
             <div className='game-layout'>
                 <div className='emptyspace-position' style={{ display: game.name === 'Typing test' ? 'block' : 'none' }}></div>
-                <div className={game.name === 'Dungeon' ? 'gamescreen-position-dungeon' : 'gamescreen-position'}>
+                <div className={'gamescreen-position'}>
                     <GameScreen game={game}/>
                 </div>
                 <div className='scoreboard-position' style={{ display: game.name === 'Typing test' ? 'block' : 'none' }}><Scoreboard scoreboard={scoreboard} loading={loadingScores} /></div>

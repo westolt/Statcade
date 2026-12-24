@@ -16,7 +16,7 @@ const GameScreen = ({ game }) => {
         <iframe
         src={gameUrl.toString()}
         title={game.name}
-        className={game.name === 'Dungeon' ? 'game-iframe-dungeon' : 'game-iframe'}
+        className={'game-iframe'}
         scrolling="no"
         />
     )
